@@ -1,11 +1,11 @@
 Welcome to the docu-mate wiki!
  # errors and solutions
- ##error
+ ## error
   (Could not find public function for 'documents:createDocument'. Did you forget to run npx convex dev or npx convex deploy?)
- ###description
+ ### description
    it indicates that the createDocument mutation is not yet available on the Convex server. This can happen if you haven't deployed the mutation or started your Convex development server.
 
- ##solution
+ ## solution
    Ensure Convex Dev Server is Running
 
    Run the following command to start the Convex dev server in your project directory:
