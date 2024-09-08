@@ -1,5 +1,5 @@
 Welcome to the docu-mate wiki!
- #errors and solutions
+ # errors and solutions
  ##error
   (Could not find public function for 'documents:createDocument'. Did you forget to run npx convex dev or npx convex deploy?)
  ###description
