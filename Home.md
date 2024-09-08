@@ -14,3 +14,15 @@ Welcome to the docu-mate wiki!
    npx convex dev
    ```
    This command runs the development server locally and makes your mutations available.
+
+ # error
+  ## Resolving Mutation Issues
+
+Whenever you make changes to your Convex backend, remember to run:
+ ```bash
+ npx convex codegen 
+
+ ```
+to regenerate the API files so that your frontend recognizes the updates.
+This setup ensures that Convex mutations are properly connected to your frontend and works smoothly with Clerk for authentication.
+
